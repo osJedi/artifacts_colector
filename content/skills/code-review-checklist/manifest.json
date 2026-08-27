@@ -1,0 +1,6 @@
+{
+  "description": "Checklist guiding a consistent, thorough code review before approving a pull request.",
+  "tags": {
+    "stable": "1.0.0"
+  }
+}
